@@ -828,6 +828,12 @@
       "image": "games/gallery/taman-nektar.jpeg",
       "excerpt": "Bantu Cera si Kupu-kupu mengumpulkan nektar sebanyak-banyaknya di taman yang indah! Hati-hati dengan lebah yang sedang berjaga agar kamu tidak tersengat.",
       "link": "games/taman_nektar.html"
+    },
+    {
+      "title": "Downwild",
+      "image": "games/gallery/downwild.jpg",
+      "excerpt": ".",
+      "link": "https://downwild.pages.dev/"
     }
   ]
 }
