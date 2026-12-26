@@ -832,8 +832,32 @@
     {
       "title": "Downwild",
       "image": "games/gallery/downwild.jpg",
-      "excerpt": ".",
+      "excerpt": "Downwild adalah game balap sepeda gunung (downhill) bergaya arkade berbasis browser yang dapat dimainkan secara gratis.",
       "link": "https://downwild.pages.dev/"
+    },
+    {
+      "title": "Fire Season",
+      "image": "games/gallery/fireseason.jpg",
+      "excerpt": "Permainan aksi di mana kamu mengendalikan pesawat.",
+      "link": "https://fire-season.pages.dev/"
+    },
+    {
+      "title": "Bicycle Kicks",
+      "image": "games/gallery/bicyclekicks.jpg",
+      "excerpt": "Game sepak bola arkade 4v4 bergaya anime/cel-shaded buatan Guido Rosso yang bisa dimainkan langsung di browser",
+      "link": "https://rive.app/realm/?post=bicycle-kicks-d6xg4v"
+    },
+    {
+      "title": "Nyelip!",
+      "image": "games/gallery/insyntive.jpg",
+      "excerpt": "Game simulasi mengendarai motor berbasis browser buatan kreator Indonesia, Dhany Indraswara, lewat studio INSYNTIVE yang mengangkat kemacetan kawasan TB Simatupang, Jakarta Selatan",
+      "link": "https://insyntive.com/tbsimatupang/"
+    },
+    {
+      "title": "Skywake Festival Run",
+      "image": "games/gallery/skywave.jpg",
+      "excerpt": "Game balap 3D multiplayer gratis berbasis browser (WebGL/Three.js) tempat kamu menunggangi pari terbang (flying mantas) bersama Kite dan Mo melintasi suasana festival Oru.",
+      "link": "https://app.usecrayon.ai/play/skywake-festival-run?utm_source=share&utm_surface=play_page"
     }
   ]
 }
