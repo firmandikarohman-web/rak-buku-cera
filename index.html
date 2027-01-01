@@ -58,13 +58,11 @@
 
             <ul class="nav-links">
                 <li><a href="#home">Beranda</a></li>
-                <li><a href="#currently-reading">Sedang Dibaca</a></li>
-                <li><a href="#reading-list">Jejak Baca</a></li>
-                <li><a href="#target-list">Antrean Baca</a></li>
+                <li><a href="#list-buku">List Buku</a></li>
+                <li><a href="#gallery">Galeri</a></li>
                 <li><a href="#about">Kisah Cera</a></li>
                 <li><a href="#blog">Blog</a></li>
                 <li><a href="#games">Permainan</a></li>
-                <li><a href="#gallery">Galeri</a></li>
                 <li><a href="#contact">Sapa Kami</a></li>
             </ul>
         </div>
@@ -97,103 +95,114 @@
 
                 <!-- Scroll Down Arrow -->
                 <div class="scroll-down-container">
-                    <a href="#currently-reading" class="scroll-down-btn reveal-stagger"
-                        aria-label="Scroll to Now Reading Section">
+                    <a href="#list-buku" class="scroll-down-btn reveal-stagger"
+                        aria-label="Scroll to List Buku Section">
                         <i data-feather="chevron-down"></i>
                     </a>
                 </div>
             </section>
 
-            <!-- Currently Reading Section -->
-            <section id="currently-reading" class="section section-scroll mb-large">
-                <h2 class="section-title reveal-stagger">Buku yang Sedang Kami Baca</h2>
-                <div class="glass-card full-width-card">
-                    <div id="currently-reading-container" style="display: flex; justify-content: center; width: 100%;">
-                        <!-- Dynamic Currently Reading Content -->
+            <!-- List Buku Section (Unified Stack Card) -->
+            <section id="list-buku" class="section section-scroll mb-large">
+                <h2 class="section-title reveal-stagger">List Buku</h2>
+                <div class="glass-card full-width-card list-buku-card">
+                    <div id="currently-reading-container" class="stack-host">
+                        <!-- Dynamic Stack Card Content -->
                     </div>
                 </div>
             </section>
         </div>
 
-        <!-- Reading List Section -->
-        <section id="reading-list" class="section section-scroll mb-large">
-            <h2 class="section-title reveal-stagger">Jejak Baca</h2>
+        <!-- Search Results Section (hidden unless searching) -->
+        <section id="search-results" class="section section-scroll mb-large" style="display: none;">
+            <h2 class="section-title reveal-stagger">Hasil Pencarian</h2>
             <div class="glass-card list-card">
-                <div id="reading-list-container" class="bookshelf-grid">
-                    <!-- Dynamic content -->
+                <div id="search-results-container" class="bookshelf-grid">
+                    <!-- Dynamic search results -->
                 </div>
             </div>
         </section>
 
-        <!-- Target List Section -->
-        <section id="target-list" class="section section-scroll mb-large">
-            <h2 class="section-title reveal-stagger">Buku yang Ingin Kami Baca</h2>
+        <!-- All Books Section (toggled by "Lihat Semua" in List Buku) -->
+        <section id="all-books-section" class="section mb-large" style="display: none; padding-top: 40px;">
+            <div class="stack-expanded-header">
+                <h2 class="section-title reveal-stagger in-view" style="margin-bottom: 0;">Semua Buku</h2>
+                <button type="button" class="stack-see-all-btn stack-close-btn" id="close-all-books-btn">
+                    <i data-feather="x"></i><span>Tutup</span>
+                </button>
+            </div>
             <div class="glass-card list-card">
-                <div id="target-list-container" class="bookshelf-grid">
-                    <!-- Dynamic content -->
+                <div id="all-books-container" class="bookshelf-grid">
+                    <!-- Dynamic all books -->
                 </div>
             </div>
         </section>
 
-        <!-- About Section -->
-        <section id="about" class="section section-scroll">
-            <h2 class="section-title reveal-stagger">Kisah "Rak Buku Cera"</h2>
-            <div class="glass-card full-width-card">
-                <div class="about-content">
-                    <div class="about-image-wrapper">
-                        <div class="img-loading-wrapper is-loading"
-                            style="width: 100%; height: 100%; border-radius: inherit;">
-                            <div class="loading-icon-container">
-                                <i data-feather="smile"></i>
-                                <span class="loading-text">Memuat</span>
-                            </div>
-                            <img src="assets/profile.png" alt="Rhopalocera" class="about-image"
-                                onload="this.parentElement.classList.remove('is-loading')"
-                                onerror="this.parentElement.classList.remove('is-loading'); this.src='https://via.placeholder.com/400x400?text=Rhopalocera'">
-                        </div>
+        <!-- Pair 1: Galeri & Kisah Cera -->
+        <div class="desktop-split-pair">
+            <!-- Gallery Section -->
+            <section id="gallery" class="section section-scroll mb-large">
+                <h2 class="section-title reveal-stagger">Galeri</h2>
+                <div class="glass-card list-card pair-card">
+                    <div id="gallery-container" class="section-stack-host">
+                        <!-- Dynamic gallery stack / grid content -->
                     </div>
-                    <p class="about-narrative text-lead">
-                        "Sesibuk apa pun hari yang terlewati, membaca buku adalah jeda yang selalu kami usahakan. Bagi
-                        kami, memaknai kalimat demi kalimat adalah upaya kecil untuk terus mengisi gelas pengetahuan.
-                        Tak perlu terburu-buru menghabiskan banyak halaman; secukupnya saja, asalkan konsisten. Lewat
-                        Rak Buku Cera, kami berharap ruang ini bisa menjadi inspirasi bagi siapa pun yang sedang mencari
-                        teman bacaan di kala senggang. Mari jadikan membaca sebagai kebiasaan yang
-                        menyenangkan—berdiskusi, bertukar pikiran, dan mencatat setiap makna, agar waktu yang dilalui
-                        bersama selalu meninggalkan jejak yang bermanfaat."
-                    </p>
                 </div>
-            </div>
-        </section>
+            </section>
 
-        <!-- Blog Section -->
-        <section id="blog" class="section section-scroll mb-large">
-            <h2 class="section-title reveal-stagger">Blog</h2>
-            <div class="glass-card list-card">
-                <div id="blog-container" class="bookshelf-grid">
-                    <!-- Dynamic content -->
+            <!-- About Section -->
+            <section id="about" class="section section-scroll">
+                <h2 class="section-title reveal-stagger">Kisah "Rak Buku Cera"</h2>
+                <div class="glass-card full-width-card pair-card">
+                    <div class="about-content">
+                        <div class="about-image-wrapper">
+                            <div class="img-loading-wrapper is-loading"
+                                style="width: 100%; height: 100%; border-radius: inherit;">
+                                <div class="loading-icon-container">
+                                    <i data-feather="smile"></i>
+                                    <span class="loading-text">Memuat</span>
+                                </div>
+                                <img src="assets/profile.png" alt="Rhopalocera" class="about-image"
+                                    onload="this.parentElement.classList.remove('is-loading')"
+                                    onerror="this.parentElement.classList.remove('is-loading'); this.src='https://via.placeholder.com/400x400?text=Rhopalocera'">
+                            </div>
+                        </div>
+                        <p class="about-narrative text-lead">
+                            "Sesibuk apa pun hari yang terlewati, membaca buku adalah jeda yang selalu kami usahakan. Bagi
+                            kami, memaknai kalimat demi kalimat adalah upaya kecil untuk terus mengisi gelas pengetahuan.
+                            Tak perlu terburu-buru menghabiskan banyak halaman; secukupnya saja, asalkan konsisten. Lewat
+                            Rak Buku Cera, kami berharap ruang ini bisa menjadi inspirasi bagi siapa pun yang sedang mencari
+                            teman bacaan di kala senggang. Mari jadikan membaca sebagai kebiasaan yang
+                            menyenangkan—berdiskusi, bertukar pikiran, dan mencatat setiap makna, agar waktu yang dilalui
+                            bersama selalu meninggalkan jejak yang bermanfaat."
+                        </p>
+                    </div>
                 </div>
-            </div>
-        </section>
+            </section>
+        </div>
 
-        <!-- Game Section -->
-        <section id="games" class="section section-scroll mb-large">
-            <h2 class="section-title reveal-stagger">Permainan</h2>
-            <div class="glass-card list-card">
-                <div id="game-container" class="bookshelf-grid">
-                    <!-- Dynamic content -->
+        <!-- Pair 2: Blog & Permainan -->
+        <div class="desktop-split-pair">
+            <!-- Blog Section -->
+            <section id="blog" class="section section-scroll mb-large">
+                <h2 class="section-title reveal-stagger">Blog</h2>
+                <div class="glass-card list-card pair-card">
+                    <div id="blog-container" class="section-stack-host">
+                        <!-- Dynamic blog stack / grid content -->
+                    </div>
                 </div>
-            </div>
-        </section>
+            </section>
 
-        <!-- Gallery Section -->
-        <section id="gallery" class="section section-scroll mb-large">
-            <h2 class="section-title reveal-stagger">Galeri</h2>
-            <div class="glass-card list-card">
-                <div id="gallery-container" class="bookshelf-grid gallery-grid">
-                    <!-- Dynamic content -->
+            <!-- Game Section -->
+            <section id="games" class="section section-scroll mb-large">
+                <h2 class="section-title reveal-stagger">Permainan</h2>
+                <div class="glass-card list-card pair-card">
+                    <div id="game-container" class="section-stack-host">
+                        <!-- Dynamic games stack / grid content -->
+                    </div>
                 </div>
-            </div>
-        </section>
+            </section>
+        </div>
 
         <!-- Contact Section -->
         <section id="contact" class="section section-scroll mb-large">
@@ -222,6 +231,7 @@
     </main>
 
     <script src="script.js"></script>
+    <script src="butterfly-cursor.js"></script>
     <script>
         feather.replace();
     </script>
